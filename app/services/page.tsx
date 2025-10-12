@@ -1,11 +1,21 @@
-import type { Metadata } from "next"
-import { Card, CardContent } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
-import Link from "next/link"
-import { BookOpen, Users, TrendingUp, Award, Briefcase, GraduationCap, BarChart3, Shield } from "lucide-react"
+import type { Metadata } from "next";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import {
+  BookOpen,
+  Users,
+  TrendingUp,
+  Award,
+  Briefcase,
+  GraduationCap,
+  BarChart3,
+  Shield,
+} from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Training & Services - Comprehensive Organizational Development Solutions",
+  title:
+    "Training & Services - Comprehensive Organizational Development Solutions",
   description:
     "Explore RAIB Consultants' comprehensive training programs: capacity building, organizational development, technical assistance, leadership development, and more. 70+ courses across 6 categories.",
   keywords: [
@@ -22,7 +32,7 @@ export const metadata: Metadata = {
     description:
       "Comprehensive training solutions including capacity building, organizational development, and technical assistance. 70+ courses across governance, finance, HR, and more.",
   },
-}
+};
 
 export default function ServicesPage() {
   const services = [
@@ -74,16 +84,28 @@ export default function ServicesPage() {
         "Quality assurance and monitoring",
       ],
     },
-  ]
+  ];
 
   const courseCategories = [
     { icon: Briefcase, title: "Governance & Leadership", count: "15+ courses" },
-    { icon: BarChart3, title: "Finance & Administration", count: "12+ courses" },
-    { icon: GraduationCap, title: "Public Administration", count: "10+ courses" },
-    { icon: Shield, title: "Compliance & Risk Management", count: "8+ courses" },
+    {
+      icon: BarChart3,
+      title: "Finance & Administration",
+      count: "12+ courses",
+    },
+    {
+      icon: GraduationCap,
+      title: "Public Administration",
+      count: "10+ courses",
+    },
+    {
+      icon: Shield,
+      title: "Compliance & Risk Management",
+      count: "8+ courses",
+    },
     { icon: Users, title: "Human Resources", count: "14+ courses" },
     { icon: TrendingUp, title: "Project Management", count: "11+ courses" },
-  ]
+  ];
 
   return (
     <main>
@@ -95,8 +117,8 @@ export default function ServicesPage() {
               Our Training & Services
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              Comprehensive solutions designed to transform your organisation's performance and drive sustainable
-              growth.
+              Comprehensive solutions designed to transform your organisation's
+              performance and drive sustainable growth.
             </p>
           </div>
         </div>
@@ -107,7 +129,7 @@ export default function ServicesPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="space-y-16">
             {services.map((service, index) => {
-              const Icon = service.icon
+              const Icon = service.icon;
               return (
                 <div
                   key={index}
@@ -117,28 +139,34 @@ export default function ServicesPage() {
                 >
                   <div className="flex-1 space-y-6">
                     <div className="flex items-center gap-4">
-                      <div className="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                      <div className="w-14 h-14  bg-primary/10 flex items-center justify-center flex-shrink-0">
                         <Icon className="w-7 h-7 text-primary" />
                       </div>
-                      <h2 className="text-2xl md:text-3xl font-serif font-bold text-foreground">{service.title}</h2>
+                      <h2 className="text-2xl md:text-3xl font-serif font-bold text-foreground">
+                        {service.title}
+                      </h2>
                     </div>
-                    <p className="text-lg text-muted-foreground leading-relaxed">{service.description}</p>
+                    <p className="text-lg text-muted-foreground leading-relaxed">
+                      {service.description}
+                    </p>
                     <ul className="space-y-3">
                       {service.features.map((feature, idx) => (
                         <li key={idx} className="flex items-start gap-3">
                           <div className="w-1.5 h-1.5 rounded-full bg-primary mt-2.5 flex-shrink-0" />
-                          <span className="text-muted-foreground">{feature}</span>
+                          <span className="text-muted-foreground">
+                            {feature}
+                          </span>
                         </li>
                       ))}
                     </ul>
                   </div>
                   <div className="flex-1 w-full">
-                    <div className="aspect-[4/3] rounded-lg bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center">
+                    <div className="aspect-[4/3]  bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center">
                       <Icon className="w-24 h-24 text-primary/30" />
                     </div>
                   </div>
                 </div>
-              )
+              );
             })}
           </div>
         </div>
@@ -148,28 +176,38 @@ export default function ServicesPage() {
       <section className="py-16 md:py-24 bg-secondary">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16">
-            <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mb-4">Course Categories</h2>
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mb-4">
+              Course Categories
+            </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Explore our comprehensive range of training programs across multiple disciplines.
+              Explore our comprehensive range of training programs across
+              multiple disciplines.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {courseCategories.map((category, index) => {
-              const Icon = category.icon
+              const Icon = category.icon;
               return (
-                <Card key={index} className="bg-card hover:shadow-lg transition-shadow">
+                <Card
+                  key={index}
+                  className="bg-card hover:shadow-lg transition-shadow"
+                >
                   <CardContent className="p-6 space-y-4">
-                    <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
+                    <div className="w-12 h-12  bg-primary/10 flex items-center justify-center">
                       <Icon className="w-6 h-6 text-primary" />
                     </div>
                     <div className="space-y-1">
-                      <h3 className="text-lg font-serif font-bold text-foreground">{category.title}</h3>
-                      <p className="text-sm text-muted-foreground">{category.count}</p>
+                      <h3 className="text-lg font-serif font-bold text-foreground">
+                        {category.title}
+                      </h3>
+                      <p className="text-sm text-muted-foreground">
+                        {category.count}
+                      </p>
                     </div>
                   </CardContent>
                 </Card>
-              )
+              );
             })}
           </div>
         </div>
@@ -183,10 +221,15 @@ export default function ServicesPage() {
               Ready to Get Started?
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Let's discuss how our training solutions can address your organisation's specific needs.
+              Let's discuss how our training solutions can address your
+              organisation's specific needs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
-              <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
+              <Button
+                asChild
+                size="lg"
+                className="bg-primary text-primary-foreground hover:bg-primary/90"
+              >
                 <Link href="/contact">Request a Proposal</Link>
               </Button>
               <Button asChild size="lg" variant="outline">
@@ -197,5 +240,5 @@ export default function ServicesPage() {
         </div>
       </section>
     </main>
-  )
+  );
 }

@@ -104,7 +104,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             <Card className="border-2 hover:border-primary transition-colors">
               <CardContent className="p-8 space-y-4">
-                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
+                <div className="w-12 h-12  bg-primary/10 flex items-center justify-center">
                   <Users className="w-6 h-6 text-primary" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-foreground">
@@ -119,7 +119,7 @@ export default function HomePage() {
 
             <Card className="border-2 hover:border-primary transition-colors">
               <CardContent className="p-8 space-y-4">
-                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
+                <div className="w-12 h-12  bg-primary/10 flex items-center justify-center">
                   <Building2 className="w-6 h-6 text-primary" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-foreground">
@@ -134,7 +134,7 @@ export default function HomePage() {
 
             <Card className="border-2 hover:border-primary transition-colors">
               <CardContent className="p-8 space-y-4">
-                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
+                <div className="w-12 h-12  bg-primary/10 flex items-center justify-center">
                   <TrendingUp className="w-6 h-6 text-primary" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-foreground">
@@ -166,7 +166,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <Card className="bg-card hover:shadow-lg transition-shadow">
               <CardContent className="p-6 space-y-3">
-                <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                <div className="w-10 h-10  bg-primary/10 flex items-center justify-center">
                   <BookOpen className="w-5 h-5 text-primary" />
                 </div>
                 <h3 className="text-lg font-serif font-bold text-foreground">
@@ -180,7 +180,7 @@ export default function HomePage() {
 
             <Card className="bg-card hover:shadow-lg transition-shadow">
               <CardContent className="p-6 space-y-3">
-                <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                <div className="w-10 h-10  bg-primary/10 flex items-center justify-center">
                   <Target className="w-5 h-5 text-primary" />
                 </div>
                 <h3 className="text-lg font-serif font-bold text-foreground">
@@ -195,7 +195,7 @@ export default function HomePage() {
 
             <Card className="bg-card hover:shadow-lg transition-shadow">
               <CardContent className="p-6 space-y-3">
-                <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                <div className="w-10 h-10  bg-primary/10 flex items-center justify-center">
                   <TrendingUp className="w-5 h-5 text-primary" />
                 </div>
                 <h3 className="text-lg font-serif font-bold text-foreground">
@@ -209,7 +209,7 @@ export default function HomePage() {
 
             <Card className="bg-card hover:shadow-lg transition-shadow">
               <CardContent className="p-6 space-y-3">
-                <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                <div className="w-10 h-10  bg-primary/10 flex items-center justify-center">
                   <Award className="w-5 h-5 text-primary" />
                 </div>
                 <h3 className="text-lg font-serif font-bold text-foreground">

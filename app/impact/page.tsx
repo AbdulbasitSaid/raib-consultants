@@ -179,7 +179,7 @@ export default function ImpactPage() {
                 <Card key={index} className="bg-card">
                   <CardContent className="p-8 md:p-10 space-y-6">
                     <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
+                      <div className="w-12 h-12  bg-primary/10 flex items-center justify-center">
                         <Icon className="w-6 h-6 text-primary" />
                       </div>
                       <div>
@@ -293,7 +293,7 @@ export default function ImpactPage() {
             {partners.map((partner, index) => (
               <div
                 key={index}
-                className="flex items-center justify-center p-6 bg-card rounded-lg border border-border"
+                className="flex items-center justify-center p-6 bg-card  border border-border"
               >
                 <p className="text-center text-sm font-medium text-muted-foreground">
                   {partner}
