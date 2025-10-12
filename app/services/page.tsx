@@ -87,7 +87,7 @@ export default function ServicesPage() {
   ];
 
   const courseCategories = [
-    { icon: Briefcase, title: "Governance & Leadership", count: "15+ courses" },
+    { icon: Briefcase, title: "Governance & Leadership", count: "5+ courses" },
     {
       icon: BarChart3,
       title: "Finance & Administration",

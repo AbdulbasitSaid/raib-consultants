@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Our Impact - Success Stories & Client Testimonials",
   description:
-    "See the real results RAIB Consultants delivers: 5,000+ professionals trained, 200+ organizations served, 95% client satisfaction. Read case studies from NGOs, government agencies, and private sector clients.",
+    "See the real results RAIB Consultants delivers: 500+ professionals trained, 20+ organizations served, 95% client satisfaction. Read case studies from NGOs, government agencies, and private sector clients.",
   keywords: [
     "training success stories",
     "client testimonials",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "RAIB Impact - Real Results from Organizations We've Transformed",
     description:
-      "Explore success stories from NGOs, government agencies, and private sector organizations. 5,000+ professionals trained with 95% client satisfaction.",
+      "Explore success stories from NGOs, government agencies, and private sector organizations. 500+ professionals trained with 95% client satisfaction.",
   },
 };
 
@@ -125,7 +125,7 @@ export default function ImpactPage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
             <div className="text-center space-y-2">
               <div className="text-3xl md:text-4xl font-serif font-bold">
-                5,000+
+                500+
               </div>
               <div className="text-sm md:text-base opacity-90">
                 Professionals Trained
@@ -133,7 +133,7 @@ export default function ImpactPage() {
             </div>
             <div className="text-center space-y-2">
               <div className="text-3xl md:text-4xl font-serif font-bold">
-                200+
+                20+
               </div>
               <div className="text-sm md:text-base opacity-90">
                 Organisations Served
@@ -141,7 +141,7 @@ export default function ImpactPage() {
             </div>
             <div className="text-center space-y-2">
               <div className="text-3xl md:text-4xl font-serif font-bold">
-                15+
+                5+
               </div>
               <div className="text-sm md:text-base opacity-90">
                 Sectors Impacted

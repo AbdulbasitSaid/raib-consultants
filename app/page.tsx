@@ -14,12 +14,12 @@ import {
 export const metadata: Metadata = {
   title: "Home - Professional Training & Organizational Development",
   description:
-    "RAIB Consultants delivers transformative training solutions for NGOs, government agencies, and private sector organizations. Over 5,000 participants trained across 200+ organizations.",
+    "RAIB Consultants delivers transformative training solutions for NGOs, government agencies, and private sector organizations. Over 5,00 participants trained across 20+ organizations.",
   openGraph: {
     title:
       "RAIB Consultants - Professional Training & Organizational Development",
     description:
-      "Empowering organizations with transformative training that drives measurable performance improvement. 5,000+ participants trained, 200+ organizations served.",
+      "Empowering organizations with transformative training that drives measurable performance improvement. 5,00+ participants trained, 20+ organizations served.",
   },
 };
 
@@ -62,7 +62,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
             <div className="text-center space-y-2">
               <div className="text-4xl md:text-5xl font-serif font-bold">
-                5,000+
+                500+
               </div>
               <div className="text-sm md:text-base opacity-90">
                 Participants Trained
@@ -70,7 +70,7 @@ export default function HomePage() {
             </div>
             <div className="text-center space-y-2">
               <div className="text-4xl md:text-5xl font-serif font-bold">
-                200+
+                20+
               </div>
               <div className="text-sm md:text-base opacity-90">
                 Organisations Served
@@ -78,7 +78,7 @@ export default function HomePage() {
             </div>
             <div className="text-center space-y-2">
               <div className="text-4xl md:text-5xl font-serif font-bold">
-                15+
+                5+
               </div>
               <div className="text-sm md:text-base opacity-90">
                 Sectors Impacted
