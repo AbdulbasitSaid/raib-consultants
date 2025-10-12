@@ -98,7 +98,7 @@ export default function ImpactPage() {
     "World Bank",
     "African Development Bank",
     "Federal Ministry of Education",
-    "Lagos State Government",
+    "Abuja State Government",
     "Nigerian Institute of Management",
   ];
 

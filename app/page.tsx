@@ -27,15 +27,15 @@ export default function HomePage() {
   return (
     <main>
       {/* Hero Section */}
-      <section className="relative min-h-[600px] md:min-h-[700px] flex items-center justify-center bg-gradient-to-br from-card to-secondary overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/professional-training-workshop-diverse-team.jpg')] bg-cover bg-center opacity-40" />
+      <section className="relative min-h-[600px] md:min-h-[700px] flex items-center justify-center bg-gradient-to-br from-black to-primary overflow-hidden">
+        <div className="absolute inset-0 bg-[url('/professional-training-workshop-diverse-team.jpg')] bg-cover bg-center opacity-25" />
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center space-y-6 md:space-y-8">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-foreground text-balance leading-tight">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white text-balance leading-tight">
               Transforming Organisations Through Tailored Learning and
               Development Solutions
             </h1>
-            <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+            <p className="text-lg md:text-xl  max-w-2xl mx-auto leading-relaxed text-white">
               Empowering NGOs, government agencies, and private sector
               organisations with transformative training that drives measurable
               performance improvement.

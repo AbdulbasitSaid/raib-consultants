@@ -1,14 +1,14 @@
-"use client"
+"use client";
 
-import type React from "react"
+import type React from "react";
 
-import { useState } from "react"
-import { Card, CardContent } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
-import { Textarea } from "@/components/ui/textarea"
-import { Label } from "@/components/ui/label"
-import { Mail, Phone, MapPin, Send } from "lucide-react"
+import { useState } from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
+import { Mail, Phone, MapPin, Send } from "lucide-react";
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -17,20 +17,22 @@ export default function ContactPage() {
     organization: "",
     phone: "",
     message: "",
-  })
+  });
 
   const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
+    e.preventDefault();
     // Handle form submission
-    console.log("Form submitted:", formData)
-  }
+    console.log("Form submitted:", formData);
+  };
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+  ) => {
     setFormData({
       ...formData,
       [e.target.name]: e.target.value,
-    })
-  }
+    });
+  };
 
   return (
     <main>
@@ -42,7 +44,8 @@ export default function ContactPage() {
               Get in Touch
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              Let's discuss how we can help transform your organisation through tailored training solutions.
+              Let's discuss how we can help transform your organisation through
+              tailored training solutions.
             </p>
           </div>
         </div>
@@ -55,10 +58,12 @@ export default function ContactPage() {
             {/* Contact Information */}
             <div className="space-y-6">
               <div>
-                <h2 className="text-2xl md:text-3xl font-serif font-bold text-foreground mb-6">Contact Information</h2>
+                <h2 className="text-2xl md:text-3xl font-serif font-bold text-foreground mb-6">
+                  Contact Information
+                </h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  Reach out to us through any of these channels. We're here to answer your questions and discuss your
-                  training needs.
+                  Reach out to us through any of these channels. We're here to
+                  answer your questions and discuss your training needs.
                 </p>
               </div>
 
@@ -69,7 +74,9 @@ export default function ContactPage() {
                       <Mail className="w-5 h-5 text-primary" />
                     </div>
                     <div>
-                      <p className="text-sm font-semibold text-foreground mb-1">Email</p>
+                      <p className="text-sm font-semibold text-foreground mb-1">
+                        Email
+                      </p>
                       <a
                         href="mailto:info@raibconsultants.com"
                         className="text-sm text-muted-foreground hover:text-primary transition-colors"
@@ -86,7 +93,9 @@ export default function ContactPage() {
                       <Phone className="w-5 h-5 text-primary" />
                     </div>
                     <div>
-                      <p className="text-sm font-semibold text-foreground mb-1">Phone</p>
+                      <p className="text-sm font-semibold text-foreground mb-1">
+                        Phone
+                      </p>
                       <a
                         href="tel:+234XXXXXXXXX"
                         className="text-sm text-muted-foreground hover:text-primary transition-colors"
@@ -103,15 +112,21 @@ export default function ContactPage() {
                       <MapPin className="w-5 h-5 text-primary" />
                     </div>
                     <div>
-                      <p className="text-sm font-semibold text-foreground mb-1">Office</p>
-                      <p className="text-sm text-muted-foreground">Lagos, Nigeria</p>
+                      <p className="text-sm font-semibold text-foreground mb-1">
+                        Office
+                      </p>
+                      <p className="text-sm text-muted-foreground">
+                        Abuja, Nigeria
+                      </p>
                     </div>
                   </CardContent>
                 </Card>
               </div>
 
               <div className="pt-6">
-                <h3 className="text-lg font-serif font-bold text-foreground mb-3">Office Hours</h3>
+                <h3 className="text-lg font-serif font-bold text-foreground mb-3">
+                  Office Hours
+                </h3>
                 <div className="space-y-2 text-sm text-muted-foreground">
                   <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
                   <p>Saturday: 10:00 AM - 2:00 PM</p>
@@ -124,7 +139,9 @@ export default function ContactPage() {
             <div className="lg:col-span-2">
               <Card className="bg-card">
                 <CardContent className="p-6 md:p-8">
-                  <h2 className="text-2xl md:text-3xl font-serif font-bold text-foreground mb-6">Send Us a Message</h2>
+                  <h2 className="text-2xl md:text-3xl font-serif font-bold text-foreground mb-6">
+                    Send Us a Message
+                  </h2>
 
                   <form onSubmit={handleSubmit} className="space-y-6">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -213,9 +230,12 @@ export default function ContactPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-8">
-              <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mb-4">Visit Our Office</h2>
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mb-4">
+                Visit Our Office
+              </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                We're located in Lagos, Nigeria. Schedule a visit to discuss your training needs in person.
+                We're located in Abuja, Nigeria. Schedule a visit to discuss
+                your training needs in person.
               </p>
             </div>
 
@@ -228,5 +248,5 @@ export default function ContactPage() {
         </div>
       </section>
     </main>
-  )
+  );
 }
