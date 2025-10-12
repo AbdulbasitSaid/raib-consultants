@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Home - Professional Training & Organizational Development",
+  title: "Raib | Home - Professional Training & Organizational Development",
   description:
     "RAIB Consultants delivers transformative training solutions for NGOs, government agencies, and private sector organizations. Over 5,00 participants trained across 20+ organizations.",
   openGraph: {

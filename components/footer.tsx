@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { Mail, Phone, MapPin } from "lucide-react";
+import Logo from "./ui/logo";
+import RaibWordMark from "./ui/raib_word_mark";
 
 export function Footer() {
   return (
@@ -8,9 +10,10 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
           {/* Company Info */}
           <div className="space-y-4">
-            <h3 className="text-xl font-serif font-bold text-foreground">
-              RAIB Consultants
-            </h3>
+            <Link href="/" className="flex items-center gap-2">
+              <Logo className="h-16 w-auto  text-primary" />
+              <RaibWordMark className="h-16 w-auto text-[#038c72]" />
+            </Link>
             <p className="text-sm text-muted-foreground leading-relaxed">
               Transforming organisations through tailored learning and
               development solutions.

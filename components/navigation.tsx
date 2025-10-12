@@ -1,12 +1,15 @@
-"use client"
+"use client";
 
-import Link from "next/link"
-import { useState } from "react"
-import { Menu, X } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import Link from "next/link";
+import { useState } from "react";
+import { Menu, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import Logo from "./ui/logo";
+import FullLogo from "./ui/full_logo";
+import RaibWordMark from "./ui/raib_word_mark";
 
 export function Navigation() {
-  const [isOpen, setIsOpen] = useState(false)
+  const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
     { href: "/", label: "Home" },
@@ -15,15 +18,16 @@ export function Navigation() {
     { href: "/how-we-work", label: "How We Work" },
     { href: "/impact", label: "Our Impact" },
     { href: "/contact", label: "Contact" },
-  ]
+  ];
 
   return (
     <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80 border-b border-border">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center">
-            <span className="text-xl md:text-2xl font-serif font-bold text-foreground">RAIB Consultants</span>
+          <Link href="/" className="flex items-center gap-2">
+            <Logo className="h-16 w-auto  text-primary" />
+            <RaibWordMark className="h-16 w-auto text-[#038c72]" />
           </Link>
 
           {/* Desktop Navigation */}
@@ -37,13 +41,21 @@ export function Navigation() {
                 {link.label}
               </Link>
             ))}
-            <Button asChild size="sm" className="bg-primary text-primary-foreground hover:bg-primary/90">
+            <Button
+              asChild
+              size="sm"
+              className="bg-primary text-primary-foreground hover:bg-primary/90"
+            >
               <Link href="/contact">Request a Proposal</Link>
             </Button>
           </div>
 
           {/* Mobile Menu Button */}
-          <button onClick={() => setIsOpen(!isOpen)} className="md:hidden p-2 text-foreground" aria-label="Toggle menu">
+          <button
+            onClick={() => setIsOpen(!isOpen)}
+            className="md:hidden p-2 text-foreground"
+            aria-label="Toggle menu"
+          >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
@@ -62,7 +74,10 @@ export function Navigation() {
                   {link.label}
                 </Link>
               ))}
-              <Button asChild className="bg-primary text-primary-foreground hover:bg-primary/90 w-full">
+              <Button
+                asChild
+                className="bg-primary text-primary-foreground hover:bg-primary/90 w-full"
+              >
                 <Link href="/contact" onClick={() => setIsOpen(false)}>
                   Request a Proposal
                 </Link>
@@ -72,5 +87,5 @@ export function Navigation() {
         )}
       </div>
     </nav>
-  )
+  );
 }
