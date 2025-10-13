@@ -25,13 +25,13 @@ export function Navigation() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <Link href="/" className="md:flex items-center gap-2 hidden ">
-            <Logo className="h-16 w-auto  text-primary" />
-            <RaibWordMark className="h-16 w-auto text-[#038c72]" />
+          <Link href="/" className="flex items-center gap-2  ">
+            <Logo className="h-12 w-auto  text-primary" />
+            <RaibWordMark className="h-12 w-auto text-[#038c72]" />
           </Link>
-          <Link href="/" className="flex items-center gap-4 md:hidden">
+          {/* <Link href="/" className="flex items-center gap-4 md:hidden">
             <Logo className="h-16 w-auto  text-primary" />
-          </Link>
+          </Link> */}
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (
